@@ -1,5 +1,16 @@
 [
   {
+    "key": "Z292Ny9rYWlob19tbGl0XzExa2Fua3UvMjAyNi8yMDI2MTEyOF8wMTU4MQo=",
+    "projectName": "那覇港湾合同庁舎１階シャワー室等改修工事",
+    "orgName": "海上保安庁第十一管区海上保安本部",
+    "prefecture": "沖縄県",
+    "city": "那覇市",
+    "issueDate": "2026-11-28T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji71/kouji71koukoku.pdf",
+    "category": "内装工事"
+  },
+  {
     "key": "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTEyN18wMTI5Mgo=",
     "projectName": "桑野小学校屋内運動場空調設置工事のうち管工事",
     "orgName": "徳島県阿南市",
@@ -2176,27 +2187,5 @@
     "deadline": "",
     "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/576/r8.9.30_koukoku.zip",
     "category": "内装工事"
-  },
-  {
-    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMDkvMjAyNjA5MjlfNzk1ODkK",
-    "projectName": "令和８年度厚生労働省杉並宿舎世帯化改修工事",
-    "orgName": "厚生労働省",
-    "prefecture": "東京都",
-    "city": "",
-    "issueDate": "2026-09-29T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-    "category": "内装工事"
-  },
-  {
-    "key": "bmFnYW5vL2tvbWFnYW5lX2NpdHkvMjAyNi8yMDI2MDkyOV8wMDYzNwo=",
-    "projectName": "令和8年度 駅前ビル活性化センター管理事業 駒ヶ根駅前ビル「アルパ」再整備工事基本設計業務委託",
-    "orgName": "長野県駒ケ根市",
-    "prefecture": "長野県",
-    "city": "駒ケ根市",
-    "issueDate": "2026-09-29T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.komagane.nagano.jp/material/files/group/4/2026092901.zip",
-    "category": "内装修繕役務"
   }
 ]
