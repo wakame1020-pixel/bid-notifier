@@ -1,5 +1,49 @@
 [
   {
+    "key": "dG9reW8vZW52X2dhcmRlbl9rb2t5b2dhaWVuLzIwMjYvMjAyNjEyMThfMDAwMzAK",
+    "projectName": "令和８年度皇居外苑外灯LED更新等工事",
+    "orgName": "環境省皇居外苑",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "issueDate": "2026-12-18T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.env.go.jp/garden/kokyogaien/4_sup/2022/sup_00152.html",
+    "category": "内装工事"
+  },
+  {
+    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMThfODQxNDYK",
+    "projectName": "前橋地家裁桐生支部庁舎外壁改修工事",
+    "orgName": "最高裁判所",
+    "prefecture": "東京都",
+    "city": "",
+    "issueDate": "2026-12-18T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+    "category": "内装工事"
+  },
+  {
+    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMThfODQxMzAK",
+    "projectName": "横浜地家裁相模原支部庁舎外壁改修工事",
+    "orgName": "最高裁判所",
+    "prefecture": "東京都",
+    "city": "",
+    "issueDate": "2026-12-18T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+    "category": "内装工事"
+  },
+  {
+    "key": "Z2lmdS9vZ2FraV9jaXR5LzIwMjYvMjAyNjEyMThfMDA3NDAK",
+    "projectName": "1) 契約第550号 （ゼロ債務）総合体育館 第1体育館空調機設置（建築）工事",
+    "orgName": "岐阜県大垣市",
+    "prefecture": "岐阜県",
+    "city": "大垣市",
+    "issueDate": "2026-12-18T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71310/550gou_shiyoushotou.zip",
+    "category": "内装工事"
+  },
+  {
     "key": "bWl5YWdpL3NoaW9nYW1hX2NpdHkvMjAyNi8yMDI2MTIxN18wMDc3Mwo=",
     "projectName": "令８−依・単 旅客ターミナル施設補修工事",
     "orgName": "宮城県塩竃市",
@@ -1680,72 +1724,6 @@
     "issueDate": "2026-10-20T00:00:00+09:00",
     "deadline": "",
     "url": "https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081020_5_koukoku.files/5_1_koukoku_inastadium_toilet_sekkei.pdf",
-    "category": "内装修繕役務"
-  },
-  {
-    "key": "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTAxOV8wMTI1NAo=",
-    "projectName": "今津小学校高圧引込ケーブル改修工事",
-    "orgName": "徳島県阿南市",
-    "prefecture": "徳島県",
-    "city": "阿南市",
-    "issueDate": "2026-10-19T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.anan.tokushima.jp/docs/2026101500025/file_contents/1019-6.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTAxOV8wMTI1Mwo=",
-    "projectName": "旧福井分団第三班詰所除却工事",
-    "orgName": "徳島県阿南市",
-    "prefecture": "徳島県",
-    "city": "阿南市",
-    "issueDate": "2026-10-19T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.anan.tokushima.jp/docs/2026101400066/file_contents/261019-7.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "c2FpdGFtYS9taXlhc2hpcm9fdG93bi8yMDI2LzIwMjYxMDE5XzAwMDEyCg==",
-    "projectName": "学校給食センター空調設備設置工事",
-    "orgName": "埼玉県宮代町",
-    "prefecture": "埼玉県",
-    "city": "宮代町",
-    "issueDate": "2026-10-19T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000027/27029/koukoku.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "aWJhcmFraS9rYXN1bWlnYXVyYV9jaXR5LzIwMjYvMjAyNjEwMTlfMDA4OTkK",
-    "projectName": "消防本部東消防署新築工事",
-    "orgName": "茨城県かすみがうら市",
-    "prefecture": "茨城県",
-    "city": "かすみがうら市",
-    "issueDate": "2026-10-19T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.kasumigaura.lg.jp/data/doc/1792393610_doc_203_0.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "ZnVrdW9rYS9va2FnYWtpX3Rvd24vMjAyNi8yMDI2MTAxOV8wMDAwMgo=",
-    "projectName": "岡垣中学校建替工事基本設計・実施設計業務事業者選定公募型プロポーザル",
-    "orgName": "福岡県岡垣町",
-    "prefecture": "福岡県",
-    "city": "岡垣町",
-    "issueDate": "2026-10-19T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.town.okagaki.lg.jp/s032/jisshiyouryou.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "b2tpbmF3YS9va2luYXdhX3ByZWYvMjAyNi8yMDI2MTAxOV8wMTc0Mwo=",
-    "projectName": "中城御殿表御殿西側エリア展示委託業務(R8)",
-    "orgName": "沖縄県",
-    "prefecture": "沖縄県",
-    "city": "",
-    "issueDate": "2026-10-19T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/679/01ippannkyousounyuusatukoukoku.pdf",
     "category": "内装修繕役務"
   }
 ]
