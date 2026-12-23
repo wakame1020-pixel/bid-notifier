@@ -1,5 +1,49 @@
 [
   {
+    "key": "bmFnYW5vL3VlZGFfY2l0eS8yMDI2LzIwMjYxMjIyXzAyNTUwCg==",
+    "projectName": "5 塩川小学校 教員住宅解体工事",
+    "orgName": "長野県上田市",
+    "prefecture": "長野県",
+    "city": "上田市",
+    "issueDate": "2026-12-22T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.city.ueda.nagano.jp/uploaded/attachment/88150.pdf",
+    "category": "内装工事"
+  },
+  {
+    "key": "a2FuYWdhd2EvcGFyaV9nby8yMDI2LzIwMjYxMjIyXzAwODE1Cg==",
+    "projectName": "遠心力載荷装置上屋外装改修工事",
+    "orgName": "国立研究開発法人海上・港湾・航空技術研究所港湾空港技術研究所",
+    "prefecture": "神奈川県",
+    "city": "横須賀市",
+    "issueDate": "2026-12-22T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.pari.go.jp/about/procurance/pdf/bid/164k.pdf",
+    "category": "内装工事"
+  },
+  {
+    "key": "a2FuYWdhd2Eva3RyX21saXRfeW9rb2hhbWFlei8yMDI2LzIwMjYxMjIyXzAwMTY1Cg==",
+    "projectName": "鶴見労働基準監督署（２６）空調設備改修その他工事[PDF：455KB]",
+    "orgName": "国土交通省関東地方整備局横浜営繕事務所",
+    "prefecture": "神奈川県",
+    "city": "横浜市",
+    "issueDate": "2026-12-22T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000965871.pdf",
+    "category": "内装工事"
+  },
+  {
+    "key": "Z292NS9udGpfamFjLzIwMjYvMjAyNjEyMjJfMDA4MDgK",
+    "projectName": "日本芸術文化振興会きんでん九段ビル内装改修工事",
+    "orgName": "独立行政法人日本芸術文化振興会",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "issueDate": "2026-12-22T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_12/Kinden_Naiso_kouji/01_Kinden_naisou_koukoku.pdf",
+    "category": "内装工事"
+  },
+  {
     "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMjFfODQzMzgK",
     "projectName": "鹿児島地家裁名瀬支部庁舎外壁改修工事",
     "orgName": "最高裁判所",
@@ -31,6 +75,17 @@
     "deadline": "",
     "url": "https://www.city.setagaya.lg.jp/documents/37221/koukokubunn.pdf",
     "category": "内装修繕役務"
+  },
+  {
+    "key": "Z292NS9uaXJzX2dvLzIwMjYvMjAyNjEyMjFfMTI3NzMK",
+    "projectName": "（RE-17443）量子拠点間連携センター（仮称）新築工事【掲載期間：2026年12月21日～2027年1月12日】",
+    "orgName": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+    "prefecture": "千葉県",
+    "city": "千葉市",
+    "issueDate": "2026-12-21T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.qst.go.jp/uploaded/attachment/54562.pdf",
+    "category": "内装工事"
   },
   {
     "key": "dG9reW8vZW52X2dhcmRlbl9rb2t5b2dhaWVuLzIwMjYvMjAyNjEyMThfMDAwMzAK",
@@ -1592,50 +1647,6 @@
     "issueDate": "2026-10-26T00:00:00+09:00",
     "deadline": "",
     "url": "https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000003/3211/88-koukoku.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "dG9reW8vZW52X2dhcmRlbl9rb2t5b2dhaWVuLzIwMjYvMjAyNjEwMjNfMDAwMjkK",
-    "projectName": "令和８年度皇居外苑和田倉休憩所トイレ塗装等改修工事（再度公告）",
-    "orgName": "環境省皇居外苑",
-    "prefecture": "東京都",
-    "city": "千代田区",
-    "issueDate": "2026-10-23T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.env.go.jp/garden/kokyogaien/4_sup/2022/sup_00151.html",
-    "category": "内装工事"
-  },
-  {
-    "key": "dG9reW8vdG9reW9fcm91ZG91a3lva3UvMjAyNi8yMDI2MTAyM18wMDg4Ngo=",
-    "projectName": "飯田橋公共職業安定所 レイアウト変更に伴う内装工事",
-    "orgName": "厚生労働省東京労働局",
-    "prefecture": "東京都",
-    "city": "千代田区",
-    "issueDate": "2026-10-23T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://jsite.mhlw.go.jp//tokyo-roudoukyoku/content/contents/002865450.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTAvMjAyNjEwMjNfODA4MjkK",
-    "projectName": "外務本省北庁舎8階食堂内装改修工事",
-    "orgName": "外務省",
-    "prefecture": "東京都",
-    "city": "",
-    "issueDate": "2026-10-23T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-    "category": "内装工事"
-  },
-  {
-    "key": "Z292NC9lbnZfZ28vMjAyNi8yMDI2MTAyM18wNTg3Mwo=",
-    "projectName": "令和８年度皇居外苑和田倉休憩所トイレ塗装等改修工事（再度公告）",
-    "orgName": "環境省",
-    "prefecture": "東京都",
-    "city": "千代田区",
-    "issueDate": "2026-10-23T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.env.go.jp/kanbo/chotatsu/buppin/chotatsu_00052.html",
     "category": "内装工事"
   }
 ]
