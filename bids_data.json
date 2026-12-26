@@ -1,5 +1,49 @@
 [
   {
+    "key": "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTIyNV8wMTMxMQo=",
+    "projectName": "富岡雨水ポンプ場空調設備改築工事のうち管工事",
+    "orgName": "徳島県阿南市",
+    "prefecture": "徳島県",
+    "city": "阿南市",
+    "issueDate": "2026-12-25T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.city.anan.tokushima.jp/docs/2026122300024/file_contents/file_202612233104738_8.pdf",
+    "category": "内装工事"
+  },
+  {
+    "key": "c2FpdGFtYS9mdWppbWlfY2l0eS8yMDI2LzIwMjYxMjI1XzAwODU3Cg==",
+    "projectName": "市立針ケ谷コミュニティセンター長寿命化改修建築工事（ゼロ債務）",
+    "orgName": "埼玉県富士見市",
+    "prefecture": "埼玉県",
+    "city": "富士見市",
+    "issueDate": "2026-12-25T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.city.fujimi.saitama.jp/60jigyo/17nyuusatsu/2013-0404-1602-175/2013nyusatu/R8ippankyousoukokuji.files/08_kokuji12251.pdf",
+    "category": "内装工事"
+  },
+  {
+    "key": "aHlvZ28vc2hpc29fY2l0eS8yMDI2LzIwMjYxMjI1XzAxOTk0Cg==",
+    "projectName": "K01 千種中学校屋内運動場床改修工事",
+    "orgName": "兵庫県宍粟市",
+    "prefecture": "兵庫県",
+    "city": "宍粟市",
+    "issueDate": "2026-12-25T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.city.shiso.lg.jp/material/files/group/29/261225_K01_1_chikusachuuokunaiundoujouyukakaishuu_koukokusho.pdf",
+    "category": "内装工事"
+  },
+  {
+    "key": "aG9ra2FpZG8vb2JpaGlyb19jaXR5LzIwMjYvMjAyNjEyMjVfMDAyMTkK",
+    "projectName": "北愛国交流広場高圧電線設置工事 別表 （PDF 115.2 KB）",
+    "orgName": "北海道帯広市",
+    "prefecture": "北海道",
+    "city": "帯広市",
+    "issueDate": "2026-12-25T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/betu1225_1.pdf",
+    "category": "内装工事"
+  },
+  {
     "key": "aGlyb3NoaW1hL3VuaW9uX2hpcm9zaGltYV93YXRlci8yMDI2LzIwMjYxMjI0XzAwNDU5Cg==",
     "projectName": "田口浄水場工業計器保守点検業務",
     "orgName": "広島水道事務所広島県広島市",
@@ -9,6 +53,17 @@
     "deadline": "",
     "url": "https://www.union.hiroshima-water.lg.jp/file/business/itakuekimu/hiroshima/261224_koukoku.pdf",
     "category": "内装修繕役務"
+  },
+  {
+    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMjRfODQ4NzQK",
+    "projectName": "長門簡裁庁舎改修工事（再度）",
+    "orgName": "最高裁判所",
+    "prefecture": "東京都",
+    "city": "",
+    "issueDate": "2026-12-24T00:00:00+09:00",
+    "deadline": "",
+    "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+    "category": "内装工事"
   },
   {
     "key": "YW9tb3JpL2dvc2hvZ2F3YXJhX2NpdHkvMjAyNi8yMDI2MTIyM18wMDU3OQo=",
@@ -1615,60 +1670,5 @@
     "deadline": "",
     "url": "https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081027_1_koukoku.files/1_1_koukoku_inahigasi_LED_sekkei.pdf",
     "category": "内装修繕役務"
-  },
-  {
-    "key": "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTAyNl8wMTI2NQo=",
-    "projectName": "大潟漁港内Ｃ防波堤標識灯更新工事",
-    "orgName": "徳島県阿南市",
-    "prefecture": "徳島県",
-    "city": "阿南市",
-    "issueDate": "2026-10-26T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.anan.tokushima.jp/docs/2026102200108/file_contents/261026-1.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "bmlpZ2F0YS9pdG9pZ2F3YV9jaXR5LzIwMjYvMjAyNjEwMjZfMDQzMjcK",
-    "projectName": "福工第1号 ビーチホールまがたまホワイエ他床張替工事 [PDFファイル／119KB]",
-    "orgName": "新潟県糸魚川市",
-    "prefecture": "新潟県",
-    "city": "糸魚川市",
-    "issueDate": "2026-10-26T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/20819.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "bmFnYW5vL3N1emFrYV9jaXR5LzIwMjYvMjAyNjEwMjZfMDAwODQK",
-    "projectName": "11月12日開札（一般競争）豊島団地消毒飛散防止ネット修繕工事",
-    "orgName": "長野県須坂市",
-    "prefecture": "長野県",
-    "city": "須坂市",
-    "issueDate": "2026-10-26T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.city.suzaka.nagano.jp/material/files/group/4/261026koukoku140_.zip",
-    "category": "内装工事"
-  },
-  {
-    "key": "bmFnYW5vL2Vudl9jaHVidV9zaGluZXRzdS8yMDI2LzIwMjYxMDI2XzAwMjcyCg==",
-    "projectName": "令和７年度（補正繰越）上信越高原国立公園鹿沢インフォメーションセンター空調設備等改修工事（再度公告）",
-    "orgName": "環境省信越自然環境事務所",
-    "prefecture": "長野県",
-    "city": "長野市",
-    "issueDate": "2026-10-26T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://chubu.env.go.jp/shinetsu/content/000437590.pdf",
-    "category": "内装工事"
-  },
-  {
-    "key": "bWllL2tpc29zYWtpX3Rvd24vMjAyNi8yMDI2MTAyNl8wMDA0OAo=",
-    "projectName": "令和8年度 上水道第6号 弘法池受水場耐震補強工事",
-    "orgName": "三重県木曾岬町",
-    "prefecture": "三重県",
-    "city": "木曾岬町",
-    "issueDate": "2026-10-26T00:00:00+09:00",
-    "deadline": "",
-    "url": "https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000003/3211/88-koukoku.pdf",
-    "category": "内装工事"
   }
 ]
